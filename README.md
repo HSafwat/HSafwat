@@ -11,7 +11,19 @@ My years in support shaped how I design systems. Here’s one question I bring t
 
 > **When something goes wrong, how will the people running the business spot it and put it right?**
 
-## Enterprise Architecture Blueprints
+## Featured projects
+
+[School Management System](https://github.com/HSafwat/school-management-system) &nbsp; · &nbsp; [Enterprise Architecture Blueprints](https://github.com/HSafwat/enterprise-architecture-blueprints)
+
+### School Management System
+
+I designed a Pre-K–12 platform that connects student records, an embedded learning management system, school transport and finance. The [product backlog](https://github.com/HSafwat/school-management-system/blob/main/BACKLOG.md) covers **80 epics and 323 use cases** across 11 domains.
+
+One design question illustrates why these systems need to work together. **If a child stays for a club instead of taking the bus, who confirms the change and who can collect them?** The [dismissal walkthrough](https://github.com/HSafwat/school-management-system/blob/main/TRANSPORT.md) follows the handoff from the classroom to the club, including what staff do when the bus crew is offline.
+
+[Explore the architecture](https://github.com/HSafwat/school-management-system/blob/main/ARCHITECTURE.md) &nbsp; · &nbsp; [Enrollment and learning](https://github.com/HSafwat/school-management-system/blob/main/LEARNING.md) &nbsp; · &nbsp; [Fees and refunds](https://github.com/HSafwat/school-management-system/blob/main/FINANCE.md) &nbsp; · &nbsp; [Purchasing and payroll](https://github.com/HSafwat/school-management-system/blob/main/OPERATIONS.md) &nbsp; · &nbsp; [Eight Python checks](https://github.com/HSafwat/school-management-system/blob/main/test_scenarios.py)
+
+### Enterprise Architecture Blueprints
 
 In [these eight case studies](https://github.com/HSafwat/enterprise-architecture-blueprints), I use fictional data to explore real operational problems. Each case includes a system map, a sequence diagram and a way to test recovery.
 
