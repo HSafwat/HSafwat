@@ -13,7 +13,7 @@ My years in support shaped how I design systems. Here’s one question I bring t
 
 ## Featured projects
 
-[School Management System](https://github.com/HSafwat/school-management-system) &nbsp; · &nbsp; [Enterprise Architecture Blueprints](https://github.com/HSafwat/enterprise-architecture-blueprints)
+[School Management System](https://github.com/HSafwat/school-management-system) &nbsp; · &nbsp; [Enterprise Data Migration Toolkit](https://github.com/HSafwat/enterprise-data-migration-toolkit) &nbsp; · &nbsp; [Enterprise Architecture Blueprints](https://github.com/HSafwat/enterprise-architecture-blueprints)
 
 ### School Management System
 
@@ -22,6 +22,14 @@ I designed a Pre-K–12 platform that connects student records, an embedded lear
 One design question illustrates why these systems need to work together. **If a child stays for a club instead of taking the bus, who confirms the change and who can collect them?** The [dismissal walkthrough](https://github.com/HSafwat/school-management-system/blob/main/TRANSPORT.md) follows the handoff from the classroom to the club, including what staff do when the bus crew is offline.
 
 [Explore the architecture](https://github.com/HSafwat/school-management-system/blob/main/ARCHITECTURE.md) &nbsp; · &nbsp; [Enrollment and learning](https://github.com/HSafwat/school-management-system/blob/main/LEARNING.md) &nbsp; · &nbsp; [Fees and refunds](https://github.com/HSafwat/school-management-system/blob/main/FINANCE.md) &nbsp; · &nbsp; [Purchasing and payroll](https://github.com/HSafwat/school-management-system/blob/main/OPERATIONS.md) &nbsp; · &nbsp; [Eight Python checks](https://github.com/HSafwat/school-management-system/blob/main/test_scenarios.py)
+
+### Enterprise Data Migration Toolkit
+
+**Can a migration balance to the last pound and still bill the wrong customers?** I built a Python and SQLite toolkit to test that question with synthetic receivables from telecom, real estate and school finance.
+
+The [quick start](https://github.com/HSafwat/enterprise-data-migration-toolkit#quick-start) walks through a CSV load, a correction and a rollback. The toolkit checks each invoice against its payer, currency, amount and due date. It blocks rollback if the target has changed since the last load.
+
+[Migration script](https://github.com/HSafwat/enterprise-data-migration-toolkit/blob/main/migrate.py) &nbsp; · &nbsp; [Reconciliation SQL](https://github.com/HSafwat/enterprise-data-migration-toolkit/blob/main/reconcile.sql) &nbsp; · &nbsp; [Three business cases](https://github.com/HSafwat/enterprise-data-migration-toolkit/blob/main/CASES.md) &nbsp; · &nbsp; [Cutover and rollback guide](https://github.com/HSafwat/enterprise-data-migration-toolkit/blob/main/RUNBOOK.md) &nbsp; · &nbsp; [13 integration tests](https://github.com/HSafwat/enterprise-data-migration-toolkit/blob/main/test_migration.py)
 
 ### Enterprise Architecture Blueprints
 
@@ -50,6 +58,8 @@ In [these eight case studies](https://github.com/HSafwat/enterprise-architecture
 | **Automation and AI** | Which decisions can we automate safely? When should a person review an exception? |
 
 ## An example from billing migration
+
+[Reproduce this discrepancy with the telecom sample](https://github.com/HSafwat/enterprise-data-migration-toolkit/blob/main/CASES.md#1--telecom-billing-cutover)
 
 A migration can pass two common checks and still leave customers with the wrong balances. In this illustrative example, both systems report two accounts and a total of EGP 1,000.
 
