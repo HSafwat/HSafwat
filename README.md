@@ -11,6 +11,23 @@ My years in support shaped how I design systems. Here’s one question I bring t
 
 > **When something goes wrong, how will the people running the business spot it and put it right?**
 
+## Enterprise Architecture Blueprints
+
+In [these eight case studies](https://github.com/HSafwat/enterprise-architecture-blueprints), I use fictional data to explore real operational problems. Each case includes a system map, a sequence diagram and a way to test recovery.
+
+| Case study | Business question |
+| --- | --- |
+| [Telecom activation](https://github.com/HSafwat/enterprise-architecture-blueprints/blob/main/01-telecom.md) | The network activated a line but the reply was lost. How can the branch confirm service without billing twice? |
+| [Property collections](https://github.com/HSafwat/enterprise-architecture-blueprints/blob/main/02-collections.md) | A buyer paid, but the ERP is offline. Should the collections team send a reminder? |
+| [Clinic scheduling](https://github.com/HSafwat/enterprise-architecture-blueprints/blob/main/03-scheduling.md) | The app and call center both see the last slot. Which patient gets a confirmed booking? |
+| [CRM–ERP integration](https://github.com/HSafwat/enterprise-architecture-blueprints/blob/main/05-crm-erp.md) | A payment arrives during a property upgrade. How do we protect the buyer’s credit before releasing the old unit? |
+| [Billing migration](https://github.com/HSafwat/enterprise-architecture-blueprints/blob/main/06-data-migration.md) | Account counts and totals match. What could still justify stopping the cutover? |
+| [API gateway design](https://github.com/HSafwat/enterprise-architecture-blueprints/blob/main/07-api-gateway.md) | A dealer floods the catalog with requests. Can the workshop still reserve the last brake kit? |
+| [AI invoice review](https://github.com/HSafwat/enterprise-architecture-blueprints/blob/main/08-ai-automation.md) | A receipt arrives after AI drafts a supplier dispute. How do we stop an outdated message from going out? |
+| [Multi-tenant SaaS](https://github.com/HSafwat/enterprise-architecture-blueprints/blob/main/09-multi-tenant-saas.md) | A teacher loses access while a report is queued. What prevents a later download? |
+
+**Explore further** &nbsp;·&nbsp; [Compare 16 integration patterns](https://github.com/HSafwat/enterprise-architecture-blueprints/blob/main/04-integration-patterns.md) &nbsp;·&nbsp; [Run the Python payment recovery demo](https://github.com/HSafwat/enterprise-architecture-blueprints/blob/main/payment_recovery.py)
+
 ## The decisions I work on
 
 | Area | Questions I help teams answer |
