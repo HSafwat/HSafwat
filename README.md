@@ -13,7 +13,26 @@ My years in support shaped how I design systems. Here’s one question I bring t
 
 ## Featured projects
 
-[School Management System](https://github.com/HSafwat/school-management-system) &nbsp; · &nbsp; [Enterprise Data Migration Toolkit](https://github.com/HSafwat/enterprise-data-migration-toolkit) &nbsp; · &nbsp; [Enterprise Architecture Blueprints](https://github.com/HSafwat/enterprise-architecture-blueprints)
+| Project | What you can explore |
+| --- | --- |
+| [Enterprise Architecture Blueprints](https://github.com/HSafwat/enterprise-architecture-blueprints) | Eight case studies with architecture diagrams, integration decisions and recovery tests |
+| [School Management System](https://github.com/HSafwat/school-management-system) | A Pre-K–12 product specification with 323 use cases across learning, transport, finance and school operations |
+| [Enterprise Data Migration Toolkit](https://github.com/HSafwat/enterprise-data-migration-toolkit) | CSV validation, SQL reconciliation and guarded rollback for receivables |
+| [AI Business Automation](https://github.com/HSafwat/ai-business-automation) | Policy retrieval, evidence checks, human approval and an optional local language model |
+| [Telecom BSS/OSS Architecture](https://github.com/HSafwat/telecom-bss-oss-architecture) | A runnable plan activation scenario with lost replies and revenue assurance |
+| [Enterprise Integration Patterns](https://github.com/HSafwat/enterprise-integration-patterns) | Reliable order delivery across independent databases with duplicate and conflict handling |
+
+### AI Business Automation
+
+**What if eight missing units arrive while finance is reviewing a supplier invoice?** The [approval workflow](https://github.com/HSafwat/ai-business-automation/blob/main/workflow.py) rechecks the evidence and retires the stale proposal before a task can be issued.
+
+The demo combines text classification, BM25 policy retrieval and a human decision. It runs offline with templates and supports retrieval-augmented generation through a local Ollama model. The scenarios use synthetic data and create local review tasks only.
+
+[Four business cases](https://github.com/HSafwat/ai-business-automation/blob/main/CASES.md) · [Architecture](https://github.com/HSafwat/ai-business-automation/blob/main/ARCHITECTURE.md) · [Evaluation](https://github.com/HSafwat/ai-business-automation/blob/main/evaluate.py) · [18 tests](https://github.com/HSafwat/ai-business-automation/blob/main/test_workflow.py)
+
+### Telecom and enterprise integration
+
+When the network activates a subscription and the response disappears, [the order manager](https://github.com/HSafwat/telecom-bss-oss-architecture/blob/main/activation.py) uses the original activation time to protect billing accuracy. When the same failure occurs after a warehouse commits an order, [the fulfillment example](https://github.com/HSafwat/enterprise-integration-patterns/blob/main/delivery.py) shows how to keep a retry from creating a second pick ticket.
 
 ### School Management System
 
@@ -47,6 +66,17 @@ In [these eight case studies](https://github.com/HSafwat/enterprise-architecture
 | [Multi-tenant SaaS](https://github.com/HSafwat/enterprise-architecture-blueprints/blob/main/09-multi-tenant-saas.md) | A teacher loses access while a report is queued. What prevents a later download? |
 
 **Explore further** &nbsp;·&nbsp; [Compare 16 integration patterns](https://github.com/HSafwat/enterprise-architecture-blueprints/blob/main/04-integration-patterns.md) &nbsp;·&nbsp; [Run the Python payment recovery demo](https://github.com/HSafwat/enterprise-architecture-blueprints/blob/main/payment_recovery.py)
+
+## More projects
+
+| Area | Business decision |
+| --- | --- |
+| [Real Estate Digital Transformation](https://github.com/HSafwat/real-estate-digital-transformation) | How can a developer switch units without losing buyer credit? |
+| [Database Administration Toolkit](https://github.com/HSafwat/database-administration-toolkit) | Which read-only checks help investigate a slow month-end close? |
+| [SaaS Product Accelerator](https://github.com/HSafwat/saas-product-accelerator) | How do shared services enforce per-tenant access and usage limits? |
+| [Technical Pre-Sales Playbook](https://github.com/HSafwat/technical-presales-playbook) | Which evidence should determine scope, pilot acceptance and pricing? |
+| [Business Process Reengineering](https://github.com/HSafwat/business-process-reengineering) | Can a team reduce refund delays while preserving independent approval? |
+| [Operations Research Use Cases](https://github.com/HSafwat/operations-research-use-cases) | Which assignment, production mix or sales portfolio makes best use of constrained capacity? |
 
 ## The decisions I work on
 
